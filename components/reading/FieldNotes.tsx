@@ -9,15 +9,7 @@ export default function FieldNotes() {
     <section id="field-notes" tabIndex={-1}>
       <div className="notes-heading">
         <div className="eyebrow">Field notes</div>
-        <h2>
-          Built to see.
-          <br />
-          <em>Designed to adapt.</em>
-        </h2>
-        <p>
-          From the first bend of light to the signals that reach the brain, each
-          structure has a distinct role.
-        </p>
+        <h2>How the eye works</h2>
       </div>
       <div className="facts">
         {facts.map(([title, body], i) => (

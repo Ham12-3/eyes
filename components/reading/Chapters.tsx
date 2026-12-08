@@ -16,16 +16,11 @@ export default function Chapters() {
         aria-labelledby="cover-title"
       >
         <div className="cover-copy">
-          <p className="edition">An atlas of the human eye</p>
-          <h1 id="cover-title">
-            More than
-            <br />
-            meets the eye.
-          </h1>
+          <h1 id="cover-title">{readings[0].title}</h1>
           <p className="standfirst">{readings[0].body}</p>
           <a className="discover" href="#surface">
             <Icon name="down" size={19} />
-            <span>Scroll to discover</span>
+            <span>Start at the surface</span>
           </a>
         </div>
       </section>

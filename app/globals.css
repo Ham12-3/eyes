@@ -264,7 +264,7 @@ dd {
   font-size: clamp(79px, 8.85vw, 175px);
   letter-spacing: -0.046em;
   line-height: 0.91;
-  white-space: nowrap;
+  text-wrap: balance;
   position: relative;
   z-index: 1;
   margin-left: -0.037em;
