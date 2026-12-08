@@ -1,0 +1,12 @@
+node_modules/
+.next/
+*.tsbuildinfo
+test-results/
+*.log
+.env*
+!.env.example
+.vercel/
+.agents/
+__pycache__/
+output/playwright/*.json
+!output/playwright/performance.json

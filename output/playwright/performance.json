@@ -1,0 +1,149 @@
+{
+  "browser": "159.0.8154.6",
+  "samples": [
+    {
+      "quality": "high",
+      "view": "assembled",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5011,
+      "renderedFrames": 300,
+      "observedFps": 59.9
+    },
+    {
+      "quality": "high",
+      "view": "peeled",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5014,
+      "renderedFrames": 300,
+      "observedFps": 59.8
+    },
+    {
+      "quality": "high",
+      "view": "scrolling",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5002,
+      "renderedFrames": 296,
+      "observedFps": 59.2
+    },
+    {
+      "quality": "balanced",
+      "view": "assembled",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5014,
+      "renderedFrames": 300,
+      "observedFps": 59.8
+    },
+    {
+      "quality": "balanced",
+      "view": "peeled",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5006,
+      "renderedFrames": 299,
+      "observedFps": 59.7
+    },
+    {
+      "quality": "balanced",
+      "view": "scrolling",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5007,
+      "renderedFrames": 299,
+      "observedFps": 59.7
+    },
+    {
+      "quality": "low",
+      "view": "assembled",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5005,
+      "renderedFrames": 299,
+      "observedFps": 59.7
+    },
+    {
+      "quality": "low",
+      "view": "peeled",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5006,
+      "renderedFrames": 299,
+      "observedFps": 59.7
+    },
+    {
+      "quality": "low",
+      "view": "scrolling",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        768
+      ],
+      "canvas": [
+        686,
+        586
+      ],
+      "intervalMs": 5012,
+      "renderedFrames": 299,
+      "observedFps": 59.7
+    }
+  ]
+}
