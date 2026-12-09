@@ -1,4 +1,5 @@
 import { readings } from "@/lib/reading";
+import { names } from "@/lib/anatomy";
 import {
   AnatomyControls,
   ColourControls,
@@ -16,6 +17,10 @@ export default function Chapters() {
         aria-labelledby="cover-title"
       >
         <div className="cover-copy">
+          <p className="eyebrow">
+            <span className="eyebrow-mark" aria-hidden="true" />
+            Interactive anatomy atlas · {names.length} structures
+          </p>
           <h1 id="cover-title">{readings[0].title}</h1>
           <p className="standfirst">{readings[0].body}</p>
           <a className="discover" href="#surface">

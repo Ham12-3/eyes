@@ -312,12 +312,27 @@ function Model({ level, downgrade }: { level: Level; downgrade: () => void }) {
           <InternalTissues level={level} model={model} />
         </Suspense>
       )}
-      <hemisphereLight args={["#d7e0e8", "#322721", 0.28]} />
-      <directionalLight ref={light} position={[-45, 42, 29]} intensity={2.45} />
+      <hemisphereLight args={["#dfe6ec", "#3a2a24", 0.2]} />
+      <directionalLight
+        ref={light}
+        position={[-45, 42, 29]}
+        color="#fff6ec"
+        intensity={2.45}
+      />
       <directionalLight
         position={[22, 12, -18]}
         color="#c5d2db"
         intensity={1.35}
+      />
+      <directionalLight
+        position={[30, -6, 34]}
+        color="#ffe3d6"
+        intensity={0.35}
+      />
+      <directionalLight
+        position={[-14, 30, -42]}
+        color="#a9c4e4"
+        intensity={0.9}
       />
       <group ref={group} scale={1000}>
         <primitive
@@ -417,8 +432,10 @@ export default function EyeScene() {
             powerPreference: "high-performance",
           }}
           onCreated={({ gl }) => {
-            gl.toneMapping = T.ACESFilmicToneMapping;
-            gl.toneMappingExposure = 1;
+            // Neutral keeps the sclera white and the iris hue true, where
+            // ACES greys highlights and shifts saturated blues.
+            gl.toneMapping = T.NeutralToneMapping;
+            gl.toneMappingExposure = 0.92;
             gl.transmissionResolutionScale = level === "high" ? 0.75 : 0.4;
           }}
           fallback="3D rendering requires WebGL 2."

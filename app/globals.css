@@ -1321,3 +1321,153 @@ dialog a {
     padding: 13px 0;
   }
 }
+
+/* Premium polish: frosted header, pill actions, hero eyebrow and a lit stage. */
+.masthead {
+  background: rgb(8 10 13 / 74%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  backdrop-filter: blur(16px) saturate(150%);
+}
+.masthead nav a {
+  transition: color 0.2s ease;
+}
+.enter {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 18px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 560;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 12%),
+    0 8px 24px -10px rgb(170 204 235 / 55%);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+.enter:hover {
+  background-color: var(--accent);
+  color: var(--ink);
+}
+.enter:active {
+  transform: scale(0.97);
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 clamp(18px, 3vh, 30px);
+  padding: 6px 14px 6px 10px;
+  border: 1px solid rgb(170 204 235 / 22%);
+  border-radius: 999px;
+  background: rgb(16 20 25 / 62%);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: #c9d6e2;
+  font: 500 0.75rem/1.3 var(--mono);
+  letter-spacing: 0.02em;
+}
+.eyebrow-mark {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgb(170 204 235 / 18%);
+  animation: eyebrow-pulse 2.4s ease-in-out infinite;
+}
+@keyframes eyebrow-pulse {
+  50% {
+    box-shadow: 0 0 0 7px rgb(170 204 235 / 4%);
+  }
+}
+.cover h1 {
+  background: linear-gradient(176deg, #ffffff 35%, #a9bccd 105%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.discover {
+  gap: 12px;
+  padding: 11px 20px 11px 16px;
+  border: 1px solid rgb(170 204 235 / 30%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 4%);
+  font-size: 13px;
+  font-weight: 520;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+.discover:hover {
+  background: rgb(170 204 235 / 12%);
+  border-color: rgb(170 204 235 / 60%);
+}
+.discover svg {
+  width: 16px;
+  height: 18px;
+}
+.model-field {
+  background:
+    radial-gradient(
+      circle at 50% 46%,
+      rgb(126 166 204 / 17%) 0%,
+      rgb(60 90 120 / 7%) 34%,
+      transparent 62%
+    ),
+    radial-gradient(ellipse closest-side, #17222d 5%, transparent 100%);
+}
+.loading {
+  background: transparent;
+}
+.loading strong {
+  animation: loading-breathe 1.8s ease-in-out infinite;
+}
+@keyframes loading-breathe {
+  50% {
+    opacity: 0.45;
+  }
+}
+.loading progress {
+  width: 140px;
+  height: 3px;
+  border: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgb(255 255 255 / 10%);
+  appearance: none;
+}
+.loading progress::-webkit-progress-bar {
+  background: rgb(255 255 255 / 10%);
+}
+.loading progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #6f95b8, var(--accent));
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+.loading progress::-moz-progress-bar {
+  background: var(--accent);
+}
+.figure-tools nav a {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+@media (max-width: 700px) {
+  .enter {
+    padding: 7px 13px;
+  }
+  .eyebrow {
+    font-size: 0.6875rem;
+    margin-bottom: 14px;
+  }
+  .discover {
+    font-size: 12px;
+    padding: 9px 16px 9px 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eyebrow-mark,
+  .loading strong {
+    animation: none;
+  }
+}
