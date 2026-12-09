@@ -33,10 +33,12 @@ export function Icon({
     | "drag"
     | "menu"
     | "close"
-    | "chevron";
+    | "chevron"
+    | "return";
   size?: number;
 }) {
   const paths = {
+    return: "M6 4v8.5A2.5 2.5 0 0 0 8.5 15H19m-4-4 4 4-4 4",
     arrow: "M4 12h15m-6-6 6 6-6 6",
     up: "M5 18 18 5M6 5h12v12",
     down: "M12 3v16m-6-6 6 6 6-6",

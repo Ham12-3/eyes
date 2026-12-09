@@ -50,7 +50,8 @@ export default function Header() {
       </nav>
       <div className="header-actions">
         <button className="enter" onClick={open}>
-          Enter experience <Icon name="up" size={14} />
+          <Icon name="return" size={15} />
+          Enter experience
         </button>
         <button
           className="hamburger"

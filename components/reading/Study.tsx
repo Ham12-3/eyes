@@ -180,8 +180,8 @@ export default function Study() {
           </div>
           {!ready && !failed && (
             <div className="loading" role="status">
-              <strong>IRIS.</strong>
-              <span>Preparing the experience.</span>
+              <span>Loading the specimen</span>
+              <strong>{loading}%</strong>
               <progress max="100" value={loading} />
             </div>
           )}

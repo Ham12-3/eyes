@@ -1,8 +1,10 @@
 // The position of each section in the document is measured after layout.
+// Specs are published reference measurements for an adult eye.
 // Its pose marks the corresponding point on the anatomical animation.
 export const readings = [
   {
     id: "overview",
+    specs: [],
     print: null,
     pose: 0,
     caption: "The eye from the front",
@@ -12,6 +14,7 @@ export const readings = [
   },
   {
     id: "surface",
+    specs: [["Central corneal thickness", "0.55 mm"], ["Iris diameter", "12 mm"], ["Pupil range", "2–8 mm"]],
     print: "sclera-plate",
     pose: 0.13,
     caption: "The iris behind the cornea",
@@ -21,6 +24,7 @@ export const readings = [
   },
   {
     id: "cornea",
+    specs: [["Scleral thickness", "0.3–1.0 mm"], ["Globe covered by sclera", "About 5/6"], ["Choroid thickness", "About 0.25 mm"]],
     print: "sclera-plate",
     pose: 0.3,
     caption: "Dark choroid beneath the sclera",
@@ -30,6 +34,7 @@ export const readings = [
   },
   {
     id: "layers",
+    specs: [["Retinal thickness", "0.1–0.5 mm"], ["Rod photoreceptors", "About 120 million"], ["Cone photoreceptors", "About 6 million"]],
     print: "choroid-plate",
     pose: 0.48,
     caption: "The choroid lifts off the retina",
@@ -39,6 +44,7 @@ export const readings = [
   },
   {
     id: "anatomy",
+    specs: [],
     print: "fundus-plate",
     pose: 0.63,
     caption: "The retina is the innermost fold",
@@ -48,6 +54,7 @@ export const readings = [
   },
   {
     id: "colour",
+    specs: [],
     print: "iris-quarter",
     pose: 0.86,
     caption: "Iris fibres around the pupil",
@@ -57,6 +64,7 @@ export const readings = [
   },
   {
     id: "perspective",
+    specs: [["Lens diameter", "About 10 mm"], ["Vitreous volume", "About 4 mL"], ["Optic nerve fibres", "About 1.2 million"]],
     print: "fundus-plate",
     pose: 1,
     caption: "The eye with its layers closed",
@@ -64,6 +72,12 @@ export const readings = [
     title: "From cornea to optic nerve",
     body: "Light passes through the cornea and pupil. The lens focuses it on the retina, where light-sensitive cells respond. The optic nerve carries the resulting signals to the brain.",
   },
+] as const;
+
+export const coverStats = [
+  ["Globe diameter", "24", "mm"],
+  ["Structures modelled", "11", ""],
+  ["Tissue layers to peel", "3", ""],
 ] as const;
 
 export function sampleReading(scroll: number, tops: number[]) {

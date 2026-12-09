@@ -14,25 +14,44 @@ export default function Colophon() {
     <>
       {" "}
       <footer>
-        <a href="#overview" aria-label="IRIS home">
-          <Wordmark />
-        </a>
-        <div>
-          <a href="#anatomy">Anatomy</a>
-          <a href="#colour">Colour experience</a>
-          <button onClick={() => show("references")}>
-            Scientific references
-          </button>
-          <button onClick={() => show("credits")}>
-            Model &amp; texture credits
+        <div className="footer-top">
+          <a href="#overview" aria-label="IRIS home">
+            <Wordmark />
+          </a>
+          <div className="footer-col">
+            <span>Atlas</span>
+            <a href="#surface">The surface</a>
+            <a href="#anatomy">Anatomy</a>
+            <a href="#colour">Colour experience</a>
+            <a href="#field-notes">Field notes</a>
+          </div>
+          <div className="footer-col">
+            <span>Sources</span>
+            <button onClick={() => show("references")}>
+              Scientific references
+            </button>
+            <button onClick={() => show("credits")}>
+              Model &amp; texture credits
+            </button>
+          </div>
+          <div className="footer-col">
+            <span>Display</span>
+            <QualitySelect />
+          </div>
+        </div>
+        <p className="footer-mark" aria-hidden="true">
+          Anatomy of the eye
+        </p>
+        <div className="footer-base">
+          <span>2026 · IRIS interactive anatomy atlas</span>
+          <button
+            onClick={() =>
+              document.getElementById("overview")?.scrollIntoView()
+            }
+          >
+            Back to top ↑
           </button>
         </div>
-        <QualitySelect />
-        <button
-          onClick={() => document.getElementById("overview")?.scrollIntoView()}
-        >
-          Back to top ↑
-        </button>
       </footer>
       <dialog ref={dialog} onClose={() => show(null)}>
         <button

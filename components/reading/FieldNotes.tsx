@@ -2,14 +2,31 @@
 import { useState } from "react";
 import { facts, names, parts } from "@/lib/anatomy";
 import { useReading } from "./ReadingContext";
+import { Icon } from "../Icons";
 export default function FieldNotes() {
   const [fact, open] = useState<number | null>(0);
   const { openExplorer } = useReading();
   return (
     <section id="field-notes" tabIndex={-1}>
+      <div className="statement">
+        <p>About 24 millimetres across</p>
+        <strong>
+          Eleven structures. One path for light, from the cornea to the optic
+          nerve.
+        </strong>
+      </div>
       <div className="notes-heading">
-        <div className="eyebrow">Field notes</div>
+        <div className="notes-label">Field notes</div>
         <h2>How the eye works</h2>
+        <p className="notes-help">
+          Want a closer look?
+          <br />
+          Open any structure in the explorer.
+        </p>
+        <button className="block-link dark" onClick={() => openExplorer()}>
+          <span>Open the explorer</span>
+          <Icon name="return" size={16} />
+        </button>
       </div>
       <div className="facts">
         {facts.map(([title, body], i) => (
@@ -19,9 +36,8 @@ export default function FieldNotes() {
               aria-controls={"fact-" + i}
               onClick={() => open(fact === i ? null : i)}
             >
-              <small>0{i + 1}</small>
               {title}
-              <span>{fact === i ? "−" : "+"}</span>
+              <span aria-hidden="true">{fact === i ? "−" : "+"}</span>
             </button>
             <p id={"fact-" + i} hidden={fact !== i}>
               {body}
