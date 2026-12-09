@@ -8,7 +8,8 @@
   --muted: #aab4bf;
   --line: #303b47;
   --accent: #aacceb;
-  --serif: "Instrument Serif", Georgia, serif;
+  --caption-size: 0.875rem;
+  --figure-ink: #e3e9ef;
   --sans: var(--font-geist-sans), Arial, sans-serif;
   --mono: var(--font-geist-mono), monospace;
   --edge: clamp(24px, 5.4vw, 112px);
@@ -248,22 +249,9 @@ dd {
   min-height: calc(100svh - var(--mast));
   padding-top: clamp(24px, 4vh, 70px);
 }
-.edition,
-.specimen figcaption i {
-  font: italic 22px/1.2 var(--serif);
-  color: #b8c6c9;
-}
-.edition {
-  font: 500 14px/1.4 var(--sans);
-  color: var(--accent);
-  margin-bottom: clamp(22px, 3.4vh, 48px);
-}
 .cover h1 {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(79px, 8.85vw, 175px);
-  letter-spacing: -0.046em;
-  line-height: 0.91;
+  font: 520 clamp(3.25rem, 6.4vw, 6rem) / 0.99 var(--sans);
+  letter-spacing: -0.04em;
   text-wrap: balance;
   position: relative;
   z-index: 1;
@@ -339,13 +327,22 @@ dd {
   justify-content: space-between;
   gap: 12px;
   padding-top: 8px;
-  color: #c0c3bf;
-  font: 13px/1.4 var(--sans);
+  color: var(--figure-ink);
+  font: 500 var(--caption-size)/1.43 var(--sans);
 }
-.specimen figcaption i {
-  font-size: 17px;
-  margin-right: 10px;
-  color: var(--paper);
+.figure-caption {
+  display: grid;
+  align-content: center;
+  gap: 2px;
+  min-width: 0;
+}
+.figure-index {
+  color: var(--accent);
+  font: 500 0.6875rem/1.2 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.figure-tools {
+  flex: none;
 }
 .figure-hint {
   color: var(--muted);
@@ -380,8 +377,7 @@ dd {
   left: 0;
   top: 0;
   pointer-events: auto;
-  font: 11px var(--mono);
-  line-height: 1.2;
+  font: 500 0.75rem/1.25 var(--sans);
   padding: 0;
 }
 .annotation svg {
@@ -482,13 +478,14 @@ dd {
 }
 .essay h2,
 .notes-heading h2 {
-  font: 400 clamp(50px, 5.3vw, 104px) / 0.99 var(--serif);
+  font: 520 clamp(2.3rem, 3.8vw, 4.25rem) / 1.04 var(--sans);
   letter-spacing: -0.035em;
   text-wrap: balance;
 }
 .body-copy,
 .notes-heading > p {
-  font-size: clamp(15px, 1.15vw, 20px);
+  font-size: clamp(1rem, 1.15vw, 1.25rem);
+  text-wrap: pretty;
   line-height: 1.62;
   color: var(--muted);
   max-width: 34em;
@@ -499,7 +496,7 @@ dd {
   min-height: calc(100svh - var(--mast));
 }
 .essay-3 h2 {
-  font-size: clamp(45px, 4.7vw, 87px);
+  font-size: clamp(2.3rem, 3.5vw, 4rem);
 }
 .essay-5 {
   min-height: calc(100svh - var(--mast));
@@ -716,7 +713,7 @@ select {
   padding: 18px 0;
 }
 .explorer-title > span {
-  font: 34px/1.1 var(--serif);
+  font: 530 clamp(1.375rem, 2vw, 2rem)/1.1 var(--sans);
   letter-spacing: -0.02em;
 }
 .inspector {
@@ -752,7 +749,8 @@ select {
   margin: 7px 0 14px;
 }
 .peel-state strong {
-  font: 400 clamp(28px, 3vw, 48px) / 1.03 var(--serif);
+  font: 520 clamp(1.5rem, 2.1vw, 2.5rem)/1.1 var(--sans);
+  letter-spacing: -0.025em;
 }
 .peel-state span {
   font: 13px var(--mono);
@@ -857,7 +855,7 @@ select {
   scroll-margin-top: var(--mast);
 }
 .notes-heading .eyebrow {
-  font: italic 21px var(--serif);
+  font: 550 0.875rem/1.4 var(--sans);
   color: #596359;
   margin-bottom: 23px;
 }
@@ -913,7 +911,7 @@ select {
   margin: 25px 0;
 }
 .atlas-index dt {
-  font: 25px var(--serif);
+  font: 550 1.125rem/1.35 var(--sans);
   margin-bottom: 7px;
 }
 footer {
@@ -956,7 +954,8 @@ dialog::backdrop {
   background: #0009;
 }
 dialog h2 {
-  font: 40px/1.05 var(--serif);
+  font: 520 2rem/1.1 var(--sans);
+  letter-spacing: -0.025em;
   margin: 5px 0 20px;
 }
 dialog p,
@@ -979,17 +978,10 @@ dialog a {
     --edge: 3.5vw;
     --mast: 64px;
   }
-  .cover h1 {
-    font-size: 9.5vw;
-  }
-  .specimen figcaption {
-    font-size: 11px;
-  }
-  .essay h2 {
-    font-size: 5.9vw;
-  }
-  .specimen figcaption i {
-    margin-right: 5px;
+}
+@media (max-width: 22rem) {
+  .study[data-explorer="false"] figcaption {
+    min-height: 4rem;
   }
 }
 @media (max-width: 700px) {
@@ -1094,13 +1086,12 @@ dialog a {
   }
   .specimen figcaption {
     padding: 2px 0 4px;
-    font-size: 10px;
+    min-height: 3.25rem;
+    gap: 8px;
     border-top: 0;
     border-bottom: 1px solid var(--line);
   }
-  .specimen figcaption i {
-    font-size: 14px;
-  }
+
   .figure-hint {
     font-size: 10px;
   }
@@ -1108,8 +1099,8 @@ dialog a {
     gap: 6px;
   }
   .figure-tools nav a {
-    width: 32px;
-    min-height: 34px;
+    width: 44px;
+    min-height: 44px;
   }
   .study[data-explorer="false"] .figure-hint {
     display: none;
@@ -1130,18 +1121,13 @@ dialog a {
     padding: 19px 0 26px;
     justify-content: center;
   }
-  .edition {
-    font-size: 13px;
-    margin-bottom: 15px;
-  }
   .cover h1 {
-    font-size: clamp(58px, 16vw, 104px);
-    line-height: 0.87;
-    letter-spacing: -0.035em;
+    font-size: clamp(2.75rem, 10.8vw, 4.5rem);
+    line-height: 1.01;
   }
   .standfirst {
-    font-size: 14px;
-    line-height: 1.46;
+    font-size: 1rem;
+    line-height: 1.5;
     max-width: 300px;
     margin-top: 17px;
   }
@@ -1155,10 +1141,10 @@ dialog a {
   }
   .essay h2,
   .essay-3 h2 {
-    font-size: clamp(39px, 10vw, 60px);
+    font-size: clamp(1.875rem, 7.7vw, 2.75rem);
   }
   .body-copy {
-    font-size: 14px;
+    font-size: 1rem;
     line-height: 1.5;
     margin-top: 12px;
   }
@@ -1171,9 +1157,7 @@ dialog a {
   .anatomy-controls {
     margin-top: 18px;
   }
-  .annotation {
-    font-size: 9px;
-  }
+
   .study[data-explorer="true"] {
     height: 100dvh;
     padding: 0 var(--edge) 12px;
@@ -1238,11 +1222,9 @@ dialog a {
     padding: 55px var(--edge);
   }
   .notes-heading h2 {
-    font-size: 53px;
+    font-size: 2.25rem;
   }
-  .notes-heading .eyebrow {
-    font-size: 19px;
-  }
+
   .facts {
     margin: 30px 0;
   }
@@ -1291,7 +1273,7 @@ dialog a {
   padding: 14px 0 10px;
 }
 .structure-key h3 {
-  font: italic 18px var(--serif);
+  font: 580 0.9375rem/1.35 var(--sans);
   color: #adbfc2;
   margin: 0 0 8px;
 }

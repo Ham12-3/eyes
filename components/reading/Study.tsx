@@ -187,13 +187,15 @@ export default function Study() {
           )}
         </div>
         <figcaption>
-          <span>
-            {!explore && <i>Fig. {index + 1}</i>}{" "}
-            {failed
-              ? "Reference view"
-              : explore
-                ? "Drag to orbit"
-                : readings[index].caption}
+          <span className="figure-caption">
+            {!explore && <span className="figure-index">Fig. {index + 1}</span>}
+            <span>
+              {failed
+                ? "Reference view"
+                : explore
+                  ? "Drag to orbit"
+                  : readings[index].caption}
+            </span>
           </span>
           <div className="figure-tools">
             {explore ? (

@@ -7,7 +7,6 @@
 | Scleral, retinal and choroidal maps | Original seeded vessel and tissue patterns in `scripts/build_textures.py` and `scripts/fundus.py` | Scleral veins, a posterior fundus with branching vascular arcades, and choroidal texture. PNG masters live in `assets/masters/`. The chapter backgrounds are duotone enlargements from the scleral and choroidal maps and the retinal chart before it is wrapped onto the model. |
 | Studio environment and shaders | Original Three.js and GLSL implementation in `components/three/materials.ts` | Locally generated lighting, iris fibres and cosmetic tint |
 | Reference eye | Render of this application's assembled model | Static reference for asset or WebGL failures |
-| Instrument Serif | The Instrument Serif Project Authors, SIL Open Font License 1.1. [Instrument Serif](https://github.com/Instrument/instrument-serif) | Self-hosted chapter titles and figure captions. Licence in `node_modules/@fontsource/instrument-serif/LICENSE`. |
 | Geist Sans and Geist Mono | Vercel, SIL Open Font License 1.1. [Geist](https://github.com/vercel/geist-font) | Self-hosted fonts. Licence in `node_modules/geist/LICENSE.txt`. |
 | Basis Universal transcoder | Binomial and contributors, Apache License 2.0. [Basis Universal](https://github.com/BinomialLLC/basis_universal) | Bundled JavaScript and WebAssembly from Three.js. Licence in `public/basis/LICENSE.txt`. |
 
